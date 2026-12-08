@@ -1,0 +1,26 @@
+# OS & Windows
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment & Secrets
+.env
+.env.*
+
+# Logs & Temporary files
+*.log
+*.tmp
+*.bak
+
+# Dependencies & Archives
+vendor/
+*.zip
+
+# Docker local overrides
+docker-compose.override.yml
